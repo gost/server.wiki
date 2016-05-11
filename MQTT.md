@@ -1,7 +1,11 @@
 # TLDR
-SensorThings MQTT spec is hard to implement using Mosquitto so for now we are not implementing it 100% according to the spec
+SensorThings MQTT spec is hard to implement using Mosquitto so for now we are not implementing it 100% according to the spec.
 
-# MQTT
+To publish a message use GOST as prefix path
+
+    Topic: GOST/RESOURCE_PATH/..
+
+# SensorThings MQTT problems and temporarily fixes
 
 We decided to not follow the MQTT SensorThings spec for now cause of some problems:
 To follow the spec we need to have full control on the MQTT broker, since there is not yet a Golang MQTT broker which is production ready we went with Mosquitto for now which leads to the following problems:
