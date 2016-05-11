@@ -1,4 +1,4 @@
-# TLDR
+# TL;DR
 SensorThings MQTT spec is hard to implement using Mosquitto so for now we are not implementing it 100% according to the spec.
 
 To publish a message use GOST as prefix path in the topic, for example to publish a new observation you can send it to the topic:
