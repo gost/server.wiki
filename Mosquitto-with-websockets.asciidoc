@@ -1,5 +1,6 @@
-# Get Mosquitto to run with websocket support
-
+Get Mosquitto to run with websocket support
+[source,python]
+----
 sudo apt-get install libwebsockets-dev
 cd /home/gost/dev
 sudo mkdir mosquitto
@@ -37,3 +38,4 @@ sudo adduser mosquitto
 sudo reboot
 
 mosquitto -c /etc/mosquitto/mosquitto.conf
+----
