@@ -14,15 +14,14 @@ cd /home/gost/dev
 sudo wget http://c-ares.haxx.se/download/c-ares-1.10.0.tar.gz
 sudo tar xvf c-ares-1.10.0.tar.gz
 cd c-ares-1.10.0
-./configure
-make
+sudo ./configure
+sudo make
 sudo make install
 cd /home/gost/dev/mosquitto/org.eclipse.mosquitto/
 sudo make
-sudo make test
 sudo make install
+sudo nano /etc/mosquitto/mosquitto.conf
 
-sudo nano /etc/mosquitto/mosquitto.config
 # Default listener</code>
 # =================================================================
 # IP address/hostname to bind the default listener to. If not
@@ -34,6 +33,7 @@ sudo nano /etc/mosquitto/mosquitto.config
 port 1883
 listener 9001
 protocol websockets
+
 sudo adduser mosquitto
 sudo reboot
 
