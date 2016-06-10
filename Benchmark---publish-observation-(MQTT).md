@@ -51,4 +51,4 @@ Changing the observation table to an UNLOGGED table and using jsonb for observat
 setup 1: 5000<br />
 setup 2: 833<br />
 
-Possible improvements can be made on the foreign key constraints, we will also try a mosquitto malaria swarm later to test Setup 1.
+Possible improvements can be made on the foreign key constraints and batch inserts, we will also try a mosquitto malaria swarm later to test Setup 1.
